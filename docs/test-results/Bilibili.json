@@ -1,0 +1,11 @@
+{
+  "platform": "Bilibili",
+  "url": "https:\/\/www.bilibili.com\/video\/BV13x41117TL",
+  "engine": "2026.10.26",
+  "timestamp": 1793075058136,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "ACCESS_RESTRICTED",
+  "reason": "網站拒絕存取，可能有地區、登入或來源限制。"
+}

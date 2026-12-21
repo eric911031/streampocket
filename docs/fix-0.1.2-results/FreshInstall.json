@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "version": "0.1.2",
+  "freshRequired": true,
+  "device": "sdk_gphone64_x86_64 Android 16",
+  "engine": "2026.10.26"
+}

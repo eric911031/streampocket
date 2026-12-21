@@ -1,0 +1,14 @@
+app/build/outputs/apk/release/app-x86_64-release.apk: 1 file pushed, 0 skipped. 101.7 MB/s (63708328 bytes in 0.598s)
+Performing Push Install
+Success
+app/build/outputs/apk/androidTest/release/app-release-androidTest.apk: 1 file pushed, 0 skipped. 30.5 MB/s (740305 bytes in 0.023s)
+Performing Push Install
+Success
+
+tw.eric.streampocket.FreshInstallTest:.
+
+Time: 5.251
+
+OK (1 test)
+
+

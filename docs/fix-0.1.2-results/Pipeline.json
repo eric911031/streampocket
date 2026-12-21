@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "fixture": "locally generated 4s MPEG4\/AAC DASH",
+  "selector": "0+1",
+  "height": 360,
+  "actualBytes": 1031421,
+  "merge": true,
+  "fullDecode": true,
+  "playback": true,
+  "mediaStore": true
+}

@@ -1,0 +1,43 @@
+
+tw.eric.streampocket.PipelineTest:......
+tw.eric.streampocket.ServiceTest:.
+tw.eric.streampocket.StorageTest:....
+tw.eric.streampocket.ShareFlowTest:
+Error in reportedShareParseRendersResultOrReadableErrorWithoutCrash(tw.eric.streampocket.ShareFlowTest):
+java.lang.AssertionError: Missing UI action: 解析影片
+	at org.junit.Assert.fail(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:11)
+	at org.junit.Assert.assertTrue(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:3)
+	at org.junit.Assert.assertNotNull(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:6)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:34)
+	at tw.eric.streampocket.ShareFlowTest.reportedShareParseRendersResultOrReadableErrorWithoutCrash(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:46)
+.
+Error in clipboardPasteButtonRemovesCaption(tw.eric.streampocket.ShareFlowTest):
+java.lang.AssertionError: Missing UI action: 貼上
+	at org.junit.Assert.fail(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:11)
+	at org.junit.Assert.assertTrue(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:3)
+	at org.junit.Assert.assertNotNull(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:6)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:34)
+	at tw.eric.streampocket.ShareFlowTest.clipboardPasteButtonRemovesCaption(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:30)
+
+
+Time: 84.661
+There were 2 failures:
+1) reportedShareParseRendersResultOrReadableErrorWithoutCrash(tw.eric.streampocket.ShareFlowTest)
+java.lang.AssertionError: Missing UI action: 解析影片
+	at org.junit.Assert.fail(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:11)
+	at org.junit.Assert.assertTrue(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:3)
+	at org.junit.Assert.assertNotNull(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:6)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:34)
+	at tw.eric.streampocket.ShareFlowTest.reportedShareParseRendersResultOrReadableErrorWithoutCrash(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:46)
+2) clipboardPasteButtonRemovesCaption(tw.eric.streampocket.ShareFlowTest)
+java.lang.AssertionError: Missing UI action: 貼上
+	at org.junit.Assert.fail(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:11)
+	at org.junit.Assert.assertTrue(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:3)
+	at org.junit.Assert.assertNotNull(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:6)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:34)
+	at tw.eric.streampocket.ShareFlowTest.clipboardPasteButtonRemovesCaption(r8-map-id-2cfa0830ebdda13ae69132c246869323cd745f0bda908bc835df5c255bdd0a60:30)
+
+FAILURES!!!
+Tests run: 14,  Failures: 2
+
+

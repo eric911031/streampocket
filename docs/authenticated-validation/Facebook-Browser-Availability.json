@@ -1,0 +1,9 @@
+{
+  "host": "www.facebook.com",
+  "path": "\/groups\/{id}\/posts\/{id}\/",
+  "ready": "complete",
+  "videoCount": 1,
+  "playableVideos": 1,
+  "httpVideoSources": 1,
+  "markers": []
+}

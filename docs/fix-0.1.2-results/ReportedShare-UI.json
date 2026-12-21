@@ -1,0 +1,8 @@
+{
+  "version": "0.1.2",
+  "input": "https:\/\/b23.tv\/Wn2zqjO",
+  "alive": true,
+  "parseStatus": "REJECTED",
+  "displayedError": "網站拒絕存取，可能有地區、登入或來源限制。\n診斷代碼：ACCESS_RESTRICTED",
+  "planCount": 0
+}

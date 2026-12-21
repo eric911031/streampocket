@@ -1,0 +1,35 @@
+--------- beginning of crash
+E/AndroidRuntime(16497): FATAL EXCEPTION: main
+E/AndroidRuntime(16497): Process: tw.eric.streampocket, PID: 16497
+E/AndroidRuntime(16497): java.lang.NoClassDefFoundError: x5.e
+E/AndroidRuntime(16497): 	at x5.i0.m(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:587)
+E/AndroidRuntime(16497): 	at x5.i0.<init>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:160)
+E/AndroidRuntime(16497): 	at q5.d.S(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:3)
+E/AndroidRuntime(16497): 	at a5.a.b(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:55)
+E/AndroidRuntime(16497): 	at a5.a.a(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:142)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.LocalEngine.initialize(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:12)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.LocalEngine.inspect(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:7)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.MainViewModel$inspect$1$result$1.invokeSuspend(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:27)
+E/AndroidRuntime(16497): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:11)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.DispatchedTask.run(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:127)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:4)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.scheduling.TaskImpl.run(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:3)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:1)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:34)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:29)
+E/AndroidRuntime(16497): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:1)
+E/AndroidRuntime(16497): 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@a0680a6, Dispatchers.Main.immediate]
+E/AndroidRuntime(16497): Caused by: java.lang.ExceptionInInitializerError
+E/AndroidRuntime(16497): 	at x5.i0.m(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:587)
+E/AndroidRuntime(16497): 	at x5.i0.<init>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:160)
+E/AndroidRuntime(16497): 	at q5.d.S(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:3)
+E/AndroidRuntime(16497): 	at a5.a.b(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:55)
+E/AndroidRuntime(16497): 	at a5.a.a(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:142)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.LocalEngine.initialize(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:12)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.LocalEngine.version(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:1)
+E/AndroidRuntime(16497): 	at tw.eric.streampocket.MainViewModel$1.invokeSuspend(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:46)
+E/AndroidRuntime(16497): 	... 8 more
+E/AndroidRuntime(16497): Caused by: java.lang.RuntimeException: class x5.a is not a concrete class
+E/AndroidRuntime(16497): 	at x5.e.c(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:59)
+E/AndroidRuntime(16497): 	at x5.e.<clinit>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:10)
+E/AndroidRuntime(16497): 	... 16 more

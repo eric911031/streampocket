@@ -1,0 +1,25 @@
+
+tw.eric.streampocket.BilibiliAcceptanceTest:.
+Error in reportedShareUiDownload360p(tw.eric.streampocket.BilibiliAcceptanceTest):
+java.lang.AssertionError: Acceptance step timed out
+	at org.junit.Assert.fail(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:11)
+	at org.junit.Assert.assertTrue(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:3)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.waitUntil(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:44)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.click(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:9)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.reportedShareUiDownload360p(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:21)
+
+
+Time: 25.1
+There was 1 failure:
+1) reportedShareUiDownload360p(tw.eric.streampocket.BilibiliAcceptanceTest)
+java.lang.AssertionError: Acceptance step timed out
+	at org.junit.Assert.fail(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:11)
+	at org.junit.Assert.assertTrue(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:3)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.waitUntil(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:44)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.click(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:9)
+	at tw.eric.streampocket.BilibiliAcceptanceTest.reportedShareUiDownload360p(r8-map-id-09726072249b8ff6c1740d0d8ee62756a4019f0d5cd63b11d681e36e8c044d22:21)
+
+FAILURES!!!
+Tests run: 2,  Failures: 1
+
+

@@ -1,0 +1,14 @@
+{
+  "platform": "Facebook-ReportedShare",
+  "url": "https:\/\/www.facebook.com\/share\/v\/EXAMPLE\/",
+  "engine": "2026.10.26",
+  "appVersion": "0.1.5",
+  "timestamp": 1793171846016,
+  "device": "Android 17 arm64-v8a",
+  "savedLoginPresent": true,
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "UNSUPPORTED",
+  "reason": "目前引擎不支援這個網址。",
+  "sanitizedError": "Authenticated request: raw diagnostic omitted"
+}

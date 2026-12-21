@@ -1,0 +1,10 @@
+
+tw.eric.streampocket.PipelineTest:......
+tw.eric.streampocket.ServiceTest:.
+tw.eric.streampocket.ScreenTest:.
+
+Time: 75.536
+
+OK (8 tests)
+
+

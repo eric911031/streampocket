@@ -1,0 +1,5 @@
+<!-- Status-bar icon: the launcher icon's download glyph alone, white on transparent.
+     Android renders small icons from alpha only; the full-bleed ic_app background showed as a white square. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M21,6h6v19l7,-7 4,4 -14,14 -14,-14 4,-4 7,7zM9,39h30v4h-30z"/>
+</vector>

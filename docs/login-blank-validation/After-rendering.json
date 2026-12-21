@@ -1,0 +1,28 @@
+{
+  "FACEBOOK": {
+    "ready": "interactive",
+    "bodyLength": 156,
+    "visiblePassword": true,
+    "host": "m.facebook.com",
+    "viewportWidth": 411,
+    "viewportHeight": 717,
+    "shown": true,
+    "hardware": true,
+    "alpha": 1,
+    "darkPixelSamples": 9885,
+    "lightPixelSamples": 116959
+  },
+  "INSTAGRAM": {
+    "ready": "complete",
+    "bodyLength": 97,
+    "visiblePassword": true,
+    "host": "www.instagram.com",
+    "viewportWidth": 411,
+    "viewportHeight": 721,
+    "shown": true,
+    "hardware": true,
+    "alpha": 1,
+    "darkPixelSamples": 8872,
+    "lightPixelSamples": 118513
+  }
+}

@@ -1,0 +1,16 @@
+test_api_error_reason_is_preserved (__main__.BilibiliPluginTest.test_api_error_reason_is_preserved) ... ok
+test_denied_metadata_never_requests_playback (__main__.BilibiliPluginTest.test_denied_metadata_never_requests_playback) ... ok
+test_failed_audio_does_not_become_silent_video (__main__.BilibiliPluginTest.test_failed_audio_does_not_become_silent_video) ... ok
+test_failed_segment_rejects_incomplete_video (__main__.BilibiliPluginTest.test_failed_segment_rejects_incomplete_video) ... ok
+test_html_error_is_not_media (__main__.BilibiliPluginTest.test_html_error_is_not_media) ... ok
+test_mobile_dispatch_preserves_part (__main__.BilibiliPluginTest.test_mobile_dispatch_preserves_part) ... ok
+test_mobile_url_uses_bilibili_extractor (__main__.BilibiliPluginTest.test_mobile_url_uses_bilibili_extractor) ... ok
+test_null_optional_audio_does_not_break_regular_audio (__main__.BilibiliPluginTest.test_null_optional_audio_does_not_break_regular_audio) ... ok
+test_redirect_preserves_part_and_discards_tracking (__main__.BilibiliPluginTest.test_redirect_preserves_part_and_discards_tracking) ... ok
+test_redirect_rejects_unrelated_destination (__main__.BilibiliPluginTest.test_redirect_rejects_unrelated_destination) ... ok
+test_source_supplied_backup_keeps_signature_and_format (__main__.BilibiliPluginTest.test_source_supplied_backup_keeps_signature_and_format) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.011s
+
+OK

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tw.eric.streampocket.MediaTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-27T05:43:42.258Z" hostname="ERIC_WORK" time="0.156">
+  <properties/>
+  <testcase name="incompatibleAudioUsesMkvWithoutFakeMp4Label" classname="tw.eric.streampocket.MediaTest" time="0.091"/>
+  <testcase name="drmFormatsAreNotShown" classname="tw.eric.streampocket.MediaTest" time="0.001"/>
+  <testcase name="separatedVideoIncludesChosenAudioAndSize" classname="tw.eric.streampocket.MediaTest" time="0.001"/>
+  <testcase name="filenameCannotEscapeFolder" classname="tw.eric.streampocket.MediaTest" time="0.011"/>
+  <testcase name="rejectsCredentialsInUrl" classname="tw.eric.streampocket.MediaTest" time="0.028"/>
+  <testcase name="plansRoundTripWithoutLosingFormatSelection" classname="tw.eric.streampocket.MediaTest" time="0.001"/>
+  <testcase name="linksPreserveFunctionalParametersAndStripKnownTracking" classname="tw.eric.streampocket.MediaTest" time="0.007"/>
+  <testcase name="unavailableAudioCannotCreateSilentHighResolutionOption" classname="tw.eric.streampocket.MediaTest" time="0.003"/>
+  <testcase name="failureClassificationNeverReturnsRawSecrets" classname="tw.eric.streampocket.MediaTest" time="0.001"/>
+  <testcase name="rejectsMissingUrl" classname="tw.eric.streampocket.MediaTest" time="0.0"/>
+  <testcase name="exactAndEstimatedSizesStayDistinct" classname="tw.eric.streampocket.MediaTest" time="0.0"/>
+  <testcase name="audioTranscodeIsEstimatedAtTargetBitrate" classname="tw.eric.streampocket.MediaTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,47 @@
+[
+  {
+    "apk": "app-arm64-v8a-release.apk",
+    "nativeBytesUnchanged": {
+      "lib/arm64-v8a/libandroidx.graphics.path.so": true,
+      "lib/arm64-v8a/libffmpeg.so": true,
+      "lib/arm64-v8a/libffmpeg.zip.so": true,
+      "lib/arm64-v8a/libffprobe.so": true,
+      "lib/arm64-v8a/libpython.so": true,
+      "lib/arm64-v8a/libpython.zip.so": true,
+      "lib/arm64-v8a/libqjs.so": true
+    },
+    "pinnedEngineCopies": [
+      "res/Nc"
+    ]
+  },
+  {
+    "apk": "app-armeabi-v7a-release.apk",
+    "nativeBytesUnchanged": {
+      "lib/armeabi-v7a/libandroidx.graphics.path.so": true,
+      "lib/armeabi-v7a/libffmpeg.so": true,
+      "lib/armeabi-v7a/libffmpeg.zip.so": true,
+      "lib/armeabi-v7a/libffprobe.so": true,
+      "lib/armeabi-v7a/libpython.so": true,
+      "lib/armeabi-v7a/libpython.zip.so": true,
+      "lib/armeabi-v7a/libqjs.so": true
+    },
+    "pinnedEngineCopies": [
+      "res/Nc"
+    ]
+  },
+  {
+    "apk": "app-x86_64-release.apk",
+    "nativeBytesUnchanged": {
+      "lib/x86_64/libandroidx.graphics.path.so": true,
+      "lib/x86_64/libffmpeg.so": true,
+      "lib/x86_64/libffmpeg.zip.so": true,
+      "lib/x86_64/libffprobe.so": true,
+      "lib/x86_64/libpython.so": true,
+      "lib/x86_64/libpython.zip.so": true,
+      "lib/x86_64/libqjs.so": true
+    },
+    "pinnedEngineCopies": [
+      "res/Nc"
+    ]
+  }
+]

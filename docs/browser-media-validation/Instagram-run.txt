@@ -1,0 +1,21 @@
+
+tw.eric.streampocket.PlatformTest:
+Error in instagramReportedStory(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Instagram-ReportedStory parse: STORY_UNAVAILABLE — Instagram 回報這則限時動態目前無法觀看，可能已過期、刪除或權限變更。已保存的登入仍保留；請改用目前可觀看的影片網址。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:6)
+	at tw.eric.streampocket.PlatformTest.instagramReportedStory(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:9)
+
+
+Time: 4.675
+There was 1 failure:
+1) instagramReportedStory(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Instagram-ReportedStory parse: STORY_UNAVAILABLE — Instagram 回報這則限時動態目前無法觀看，可能已過期、刪除或權限變更。已保存的登入仍保留；請改用目前可觀看的影片網址。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:6)
+	at tw.eric.streampocket.PlatformTest.instagramReportedStory(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:9)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

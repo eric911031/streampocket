@@ -1,0 +1,14 @@
+{
+  "platform": "Instagram-ReportedStory",
+  "url": "https:\/\/www.instagram.com\/stories\/example_user\/3000000000000000003\/",
+  "engine": "2026.10.26",
+  "appVersion": "0.1.6",
+  "timestamp": 1793172698303,
+  "device": "Android 17 arm64-v8a",
+  "savedLoginPresent": true,
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "STORY_UNAVAILABLE",
+  "reason": "Instagram 回報這則限時動態目前無法觀看，可能已過期、刪除或權限變更。已保存的登入仍保留；請改用目前可觀看的影片網址。",
+  "sanitizedError": "Authenticated request: raw diagnostic omitted"
+}

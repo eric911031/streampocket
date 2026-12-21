@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tw.eric.streampocket.ShareTextTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-10-27T05:43:42.419Z" hostname="ERIC_WORK" time="0.013">
+  <properties/>
+  <testcase name="malformedTextRemainsEditableAndErrorsDoNotExposeSecrets" classname="tw.eric.streampocket.ShareTextTest" time="0.001"/>
+  <testcase name="chineseDelimitersAndUnicodeSpacesEndTheUrl" classname="tw.eric.streampocket.ShareTextTest" time="0.002"/>
+  <testcase name="closingPunctuationDoesNotDamageBalancedUrlCharacters" classname="tw.eric.streampocket.ShareTextTest" time="0.001"/>
+  <testcase name="manualQueryEditingIsNotEagerlyTruncated" classname="tw.eric.streampocket.ShareTextTest" time="0.004"/>
+  <testcase name="knownPlatformIsPreferredOverAnAppPromotionLink" classname="tw.eric.streampocket.ShareTextTest" time="0.001"/>
+  <testcase name="nativeInitializationFailureBecomesActionableException" classname="tw.eric.streampocket.ShareTextTest" time="0.002"/>
+  <testcase name="reportedBilibiliShareDropsEntireCaption" classname="tw.eric.streampocket.ShareTextTest" time="0.001"/>
+  <testcase name="sharedPlatformLinksKeepIdsAndDropKnownTracking" classname="tw.eric.streampocket.ShareTextTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

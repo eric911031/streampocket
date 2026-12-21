@@ -1,0 +1,12 @@
+{
+  "FACEBOOK": {
+    "stored": true,
+    "readable": true,
+    "requiredCookiesPresent": true
+  },
+  "INSTAGRAM": {
+    "stored": true,
+    "readable": true,
+    "requiredCookiesPresent": true
+  }
+}

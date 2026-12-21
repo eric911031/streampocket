@@ -1,0 +1,93 @@
+{
+  "platform": "Bilibili-PartTwo",
+  "url": "https:\/\/www.bilibili.com\/video\/BV1bK411W797?p=2",
+  "engine": "2026.10.26",
+  "timestamp": 1793161101200,
+  "device": "Android 17 arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "30216",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30232",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30280",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30016",
+      "vcodec": "avc1.64001E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30032",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 480
+    }
+  ],
+  "title": "物语中的人物是如何吐槽自己的OP的 P2 帰り道\/894+羽川",
+  "duration": 97.941,
+  "formats": [
+    {
+      "selector": "30032+30280",
+      "container": "mp4",
+      "height": 480,
+      "fps": 24.39,
+      "codecs": "avc1.64001F \/ mp4a.40.2",
+      "bytes": 9037260,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30016+30280",
+      "container": "mp4",
+      "height": 360,
+      "fps": 23.81,
+      "codecs": "avc1.64001E \/ mp4a.40.2",
+      "bytes": 6929312,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    }
+  ],
+  "selected": {
+    "selector": "30032+30280",
+    "container": "mp4",
+    "height": 480,
+    "fps": 24.39,
+    "codecs": "avc1.64001F \/ mp4a.40.2",
+    "bytes": 9037260,
+    "estimated": true,
+    "merge": true,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": ""
+  },
+  "status": "PASS",
+  "stage": "download",
+  "actualBytes": 9072441,
+  "processingObserved": true,
+  "probe": "Video: h264 852x480\nAudio: aac\nDuration: 97.941338",
+  "hasAudio": true,
+  "hasVideo": true,
+  "completedStage": "publish"
+}

@@ -1,0 +1,173 @@
+{
+  "platform": "Bilibili-ReportedShare",
+  "url": "https:\/\/b23.tv\/Wn2zqjO",
+  "engine": "2026.10.26",
+  "timestamp": 1793161065894,
+  "device": "Android 17 arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "30216",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30232",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30280",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30016",
+      "vcodec": "avc1.64001E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30011",
+      "vcodec": "hvc1.1.6.L120.90",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "100022",
+      "vcodec": "av01.0.08M.08.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30032",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "30033",
+      "vcodec": "hvc1.1.6.L120.90",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "100023",
+      "vcodec": "av01.0.08M.08.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 480
+    }
+  ],
+  "title": "【游戏王ocg】2026.10.13~10.18环境速览，FTK杀不完啊杀不完",
+  "duration": 490.669,
+  "formats": [
+    {
+      "selector": "30032+30232",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ mp4a.40.2",
+      "bytes": 22205715,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30033+30232",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "hvc1.1.6.L120.90 \/ mp4a.40.2",
+      "bytes": 20715983,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "100023+30232",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "av01.0.08M.08.0.110.01.01.01.0 \/ mp4a.40.2",
+      "bytes": 20067809,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30016+30232",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "avc1.64001E \/ mp4a.40.2",
+      "bytes": 16385215,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30011+30232",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "hvc1.1.6.L120.90 \/ mp4a.40.2",
+      "bytes": 15762618,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "100022+30232",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "av01.0.08M.08.0.110.01.01.01.0 \/ mp4a.40.2",
+      "bytes": 15323285,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    }
+  ],
+  "selected": {
+    "selector": "30032+30232",
+    "container": "mp4",
+    "height": 480,
+    "fps": 30,
+    "codecs": "avc1.64001F \/ mp4a.40.2",
+    "bytes": 22205715,
+    "estimated": true,
+    "merge": true,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": ""
+  },
+  "status": "PASS",
+  "stage": "download",
+  "actualBytes": 22534152,
+  "processingObserved": true,
+  "probe": "Video: h264 852x480\nAudio: aac\nDuration: 490.666625",
+  "hasAudio": true,
+  "hasVideo": true,
+  "completedStage": "publish"
+}

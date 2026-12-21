@@ -1,0 +1,21 @@
+
+tw.eric.streampocket.PlatformTest:
+Error in bilibiliReportedShare(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Bilibili-ReportedShare parse: ACCESS_RESTRICTED — 網站拒絕存取，可能有地區、登入或來源限制。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:89)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:6)
+	at tw.eric.streampocket.PlatformTest.bilibiliReportedShare(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:15)
+
+
+Time: 5.23
+There was 1 failure:
+1) bilibiliReportedShare(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Bilibili-ReportedShare parse: ACCESS_RESTRICTED — 網站拒絕存取，可能有地區、登入或來源限制。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:89)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:6)
+	at tw.eric.streampocket.PlatformTest.bilibiliReportedShare(r8-map-id-b769392e58ea3234f1dfed3de2dd800637dd5d2154101fe7e8fadc47d139191b:15)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

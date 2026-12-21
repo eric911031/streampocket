@@ -1,0 +1,31 @@
+{
+  "version": "0.1.5",
+  "versionCode": 6,
+  "emulatorAndroid": "16",
+  "sdk": 36,
+  "webView": "134.0.6998.135",
+  "lintErrors": 0,
+  "lintWarnings": 16,
+  "unitTests": [
+    {
+      "suite": "tw.eric.streampocket.LoginPolicyTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "tw.eric.streampocket.MediaTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "tw.eric.streampocket.ShareTextTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "phoneTested": false,
+  "authenticatedPlatformDownloadsTested": false
+}

@@ -1,0 +1,41 @@
+
+tw.eric.streampocket.PipelineTest:
+Error in recordNativeComponentBuild(tw.eric.streampocket.PipelineTest):
+java.lang.ExceptionInInitializerError
+	at x5.i0.m(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:587)
+	at x5.i0.<init>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:160)
+	at q5.d.S(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:3)
+	at a5.a.b(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:55)
+	at a5.a.a(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:142)
+	at tw.eric.streampocket.LocalEngine.initialize(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:12)
+	at tw.eric.streampocket.LocalEngine.ffmpegForTest$app(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:4)
+	at tw.eric.streampocket.PipelineTest.recordNativeComponentBuild(r8-map-id-decdb9a7672b0d6f0321d65ba1c64c84da46894afeed523247b265fd11f9dc18:11)
+	... 32 trimmed
+Caused by: java.lang.RuntimeException: class x5.a is not a concrete class
+	at x5.e.c(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:59)
+	at x5.e.<clinit>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:10)
+	... 41 more
+
+
+Time: 0.018
+There was 1 failure:
+1) recordNativeComponentBuild(tw.eric.streampocket.PipelineTest)
+java.lang.ExceptionInInitializerError
+	at x5.i0.m(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:587)
+	at x5.i0.<init>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:160)
+	at q5.d.S(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:3)
+	at a5.a.b(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:55)
+	at a5.a.a(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:142)
+	at tw.eric.streampocket.LocalEngine.initialize(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:12)
+	at tw.eric.streampocket.LocalEngine.ffmpegForTest$app(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:4)
+	at tw.eric.streampocket.PipelineTest.recordNativeComponentBuild(r8-map-id-decdb9a7672b0d6f0321d65ba1c64c84da46894afeed523247b265fd11f9dc18:11)
+	... 32 trimmed
+Caused by: java.lang.RuntimeException: class x5.a is not a concrete class
+	at x5.e.c(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:59)
+	at x5.e.<clinit>(r8-map-id-e80110d6ac4dcb90ef48b5a03e34e7bdfbc53bfbd7f3deda5c6a9af35fc94fb3:10)
+	... 41 more
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

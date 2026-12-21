@@ -1,0 +1,10 @@
+
+tw.eric.streampocket.SessionStorageTest:.....
+tw.eric.streampocket.BrowserSessionPersistenceTest:.
+tw.eric.streampocket.NativeSessionBridgeTest:.
+
+Time: 4.898
+
+OK (7 tests)
+
+

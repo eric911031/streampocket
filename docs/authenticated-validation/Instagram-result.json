@@ -1,0 +1,14 @@
+{
+  "platform": "Instagram-ReportedStory",
+  "url": "https:\/\/www.instagram.com\/stories\/example_user\/3000000000000000003\/",
+  "engine": "2026.10.26",
+  "appVersion": "0.1.5",
+  "timestamp": 1793171428159,
+  "device": "Android 17 arm64-v8a",
+  "savedLoginPresent": true,
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "AUTH_REQUIRED",
+  "reason": "來源要求登入、驗證或觀看權限。Facebook／Instagram 請到設定開啟平台登入並完成驗證；原有登入資料不會因這次失敗被清除。",
+  "sanitizedError": "Authenticated request: raw diagnostic omitted"
+}

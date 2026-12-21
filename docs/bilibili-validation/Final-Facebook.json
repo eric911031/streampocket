@@ -1,0 +1,12 @@
+{
+  "platform": "Facebook-ReportedShare",
+  "url": "https:\/\/www.facebook.com\/share\/v\/EXAMPLE\/",
+  "engine": "2026.10.26",
+  "timestamp": 1793161492779,
+  "device": "Android 17 arm64-v8a",
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "FACEBOOK_UNAVAILABLE",
+  "reason": "Facebook 未提供可解析的影音資料，可能需要登入／社團權限，或網站格式已變更。此版本尚無法下載這個連結；請在 Facebook 確認存取權限。",
+  "sanitizedError": "IllegalStateException: ERROR: [facebook] 100000000000001: Cannot parse data; please report this issue on  [URL] , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n"
+}

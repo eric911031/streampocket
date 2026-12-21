@@ -1,0 +1,11 @@
+{
+  "version": "0.1.6",
+  "FACEBOOK": {
+    "retained": true,
+    "readable": true
+  },
+  "INSTAGRAM": {
+    "retained": true,
+    "readable": true
+  }
+}

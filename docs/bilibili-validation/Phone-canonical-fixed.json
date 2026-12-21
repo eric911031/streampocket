@@ -1,0 +1,132 @@
+{
+  "platform": "Bilibili",
+  "url": "https:\/\/www.bilibili.com\/video\/BV13x41117TL",
+  "engine": "2026.10.26",
+  "timestamp": 1793160249262,
+  "device": "Android 17 arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "30216",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30232",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30280",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "100022",
+      "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30016",
+      "vcodec": "avc1.64001E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "100023",
+      "vcodec": "av01.0.00M.10.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "30032",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 480
+    }
+  ],
+  "title": "阿滴英文｜英文歌分享#6 \"Closer",
+  "duration": 554.117,
+  "formats": [
+    {
+      "selector": "30032+30280",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30.303,
+      "codecs": "avc1.64001F \/ mp4a.40.2",
+      "bytes": 67907799,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "100023+30280",
+      "container": "mp4",
+      "height": 480,
+      "fps": 29.97,
+      "codecs": "av01.0.00M.10.0.110.01.01.01.0 \/ mp4a.40.2",
+      "bytes": 26435466,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30016+30280",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30.303,
+      "codecs": "avc1.64001E \/ mp4a.40.2",
+      "bytes": 37658136,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "100022+30280",
+      "container": "mp4",
+      "height": 360,
+      "fps": 29.97,
+      "codecs": "av01.0.00M.10.0.110.01.01.01.0 \/ mp4a.40.2",
+      "bytes": 22939542,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    }
+  ],
+  "selected": {
+    "selector": "30016+30280",
+    "container": "mp4",
+    "height": 360,
+    "fps": 30.303,
+    "codecs": "avc1.64001E \/ mp4a.40.2",
+    "bytes": 37658136,
+    "estimated": true,
+    "merge": true,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": ""
+  },
+  "status": "FAIL",
+  "stage": "download",
+  "failedStage": "download",
+  "errorCode": "ENGINE_ERROR",
+  "reason": "引擎無法完成此操作。可能是網站變更或媒體格式問題；請查看診斷代碼並重新解析。",
+  "sanitizedError": "IllegalStateException: ERROR: \n[download] Got error: HTTP Error 567: Unknown Status. Giving up after 3 retries\nERROR: \n[download] Got error: HTTP Error 567: Unknown Status. Giving up after 3 retries\n",
+  "httpStatus": 567
+}

@@ -1,0 +1,41 @@
+
+tw.eric.streampocket.NativeSessionBridgeTest:.
+tw.eric.streampocket.ShareFlowTest:
+Error in reportedShareParseRendersResultOrReadableErrorWithoutCrash(tw.eric.streampocket.ShareFlowTest):
+java.lang.AssertionError: Timed out waiting for UI state
+	at org.junit.Assert.fail(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:11)
+	at org.junit.Assert.assertTrue(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:3)
+	at tw.eric.streampocket.ShareFlowTest.waitUntil(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:44)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:9)
+	at tw.eric.streampocket.ShareFlowTest.reportedShareParseRendersResultOrReadableErrorWithoutCrash(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:46)
+.
+Error in clipboardPasteButtonRemovesCaption(tw.eric.streampocket.ShareFlowTest):
+java.lang.AssertionError: Timed out waiting for UI state
+	at org.junit.Assert.fail(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:11)
+	at org.junit.Assert.assertTrue(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:3)
+	at tw.eric.streampocket.ShareFlowTest.waitUntil(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:44)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:9)
+	at tw.eric.streampocket.ShareFlowTest.clipboardPasteButtonRemovesCaption(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:30)
+
+
+Time: 39.147
+There were 2 failures:
+1) reportedShareParseRendersResultOrReadableErrorWithoutCrash(tw.eric.streampocket.ShareFlowTest)
+java.lang.AssertionError: Timed out waiting for UI state
+	at org.junit.Assert.fail(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:11)
+	at org.junit.Assert.assertTrue(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:3)
+	at tw.eric.streampocket.ShareFlowTest.waitUntil(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:44)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:9)
+	at tw.eric.streampocket.ShareFlowTest.reportedShareParseRendersResultOrReadableErrorWithoutCrash(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:46)
+2) clipboardPasteButtonRemovesCaption(tw.eric.streampocket.ShareFlowTest)
+java.lang.AssertionError: Timed out waiting for UI state
+	at org.junit.Assert.fail(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:11)
+	at org.junit.Assert.assertTrue(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:3)
+	at tw.eric.streampocket.ShareFlowTest.waitUntil(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:44)
+	at tw.eric.streampocket.ShareFlowTest.click(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:9)
+	at tw.eric.streampocket.ShareFlowTest.clipboardPasteButtonRemovesCaption(r8-map-id-96d21c0ef33a27a40460a3dc73feccdeac9306a13bbad74fa2788035e5f8b31a:30)
+
+FAILURES!!!
+Tests run: 4,  Failures: 2
+
+

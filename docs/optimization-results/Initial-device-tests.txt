@@ -1,0 +1,51 @@
+
+tw.eric.streampocket.PipelineTest:......
+tw.eric.streampocket.ServiceTest:.
+tw.eric.streampocket.StorageTest:...
+tw.eric.streampocket.ScreenTest:
+Error in captureRenderedHome(tw.eric.streampocket.ScreenTest):
+java.io.FileNotFoundException: home.png: open failed: EROFS (Read-only file system)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:259)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:208)
+	at tw.eric.streampocket.ScreenTest.captureRenderedHome(r8-map-id-be484fb7a7d8e0ac38441310078f48978206e2e635913b2e033042fffe617443:76)
+	... 32 trimmed
+Caused by: android.system.ErrnoException: open failed: EROFS (Read-only file system)
+	at libcore.io.Linux.open(Native Method)
+	at libcore.io.ForwardingOs.open(ForwardingOs.java:574)
+	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+	at libcore.io.ForwardingOs.open(ForwardingOs.java:574)
+	at android.app.AndroidForwardingOs.open(AndroidForwardingOs.java:120)
+	at libcore.io.IoBridge.open(IoBridge.java:560)
+	... 36 more
+
+Error in captureSettingsAndExportReports(tw.eric.streampocket.ScreenTest):
+java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+	at tw.eric.streampocket.ScreenTest.captureSettingsAndExportReports(r8-map-id-be484fb7a7d8e0ac38441310078f48978206e2e635913b2e033042fffe617443:48)
+
+
+Time: 88.033
+There were 2 failures:
+1) captureRenderedHome(tw.eric.streampocket.ScreenTest)
+java.io.FileNotFoundException: home.png: open failed: EROFS (Read-only file system)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:259)
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:208)
+	at tw.eric.streampocket.ScreenTest.captureRenderedHome(r8-map-id-be484fb7a7d8e0ac38441310078f48978206e2e635913b2e033042fffe617443:76)
+	... 32 trimmed
+Caused by: android.system.ErrnoException: open failed: EROFS (Read-only file system)
+	at libcore.io.Linux.open(Native Method)
+	at libcore.io.ForwardingOs.open(ForwardingOs.java:574)
+	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+	at libcore.io.ForwardingOs.open(ForwardingOs.java:574)
+	at android.app.AndroidForwardingOs.open(AndroidForwardingOs.java:120)
+	at libcore.io.IoBridge.open(IoBridge.java:560)
+	... 36 more
+2) captureSettingsAndExportReports(tw.eric.streampocket.ScreenTest)
+java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.Class java.lang.Object.getClass()' on a null object reference
+	at tw.eric.streampocket.ScreenTest.captureSettingsAndExportReports(r8-map-id-be484fb7a7d8e0ac38441310078f48978206e2e635913b2e033042fffe617443:48)
+
+FAILURES!!!
+Tests run: 12,  Failures: 2
+
+

@@ -1,0 +1,59 @@
+{
+  "platform": "Facebook-ReportedShare",
+  "url": "https:\/\/www.facebook.com\/share\/v\/EXAMPLE\/",
+  "engine": "2026.10.26",
+  "appVersion": "0.1.6",
+  "timestamp": 1793172649263,
+  "device": "Android 17 arm64-v8a",
+  "savedLoginPresent": true,
+  "metadataFormats": [
+    {
+      "id": "browser-current",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 360
+    }
+  ],
+  "title": "Facebook",
+  "duration": 23.637007,
+  "formats": [
+    {
+      "selector": "browser-current",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "h264 \/ aac",
+      "bytes": 1526638,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "登入網頁目前提供的來源"
+    }
+  ],
+  "selected": {
+    "selector": "browser-current",
+    "container": "mp4",
+    "height": 360,
+    "fps": 30,
+    "codecs": "h264 \/ aac",
+    "bytes": 1526638,
+    "estimated": false,
+    "merge": false,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": "登入網頁目前提供的來源"
+  },
+  "status": "PASS",
+  "stage": "download",
+  "actualBytes": 1526638,
+  "processingObserved": false,
+  "probe": "Video: h264 564x360\nAudio: aac\nDuration: 23.637007",
+  "hasAudio": true,
+  "hasVideo": true,
+  "retainedInDownloads": true,
+  "outputUri": "content:\/\/media\/external\/downloads\/167882",
+  "completedStage": "publish"
+}

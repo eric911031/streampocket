@@ -1,0 +1,11 @@
+{
+  "platform": "Instagram",
+  "url": "https:\/\/www.instagram.com\/tv\/BkfuX9UB-eK\/",
+  "engine": "2026.10.26",
+  "timestamp": 1793076595104,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "AUTH_REQUIRED",
+  "reason": "來源要求登入或驗證。此版本只處理可直接存取的公開內容，請在原網站確認權限。"
+}

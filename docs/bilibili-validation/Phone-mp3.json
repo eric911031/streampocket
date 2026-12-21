@@ -1,0 +1,159 @@
+{
+  "platform": "Bilibili-ReportedShare",
+  "url": "https:\/\/b23.tv\/Wn2zqjO",
+  "engine": "2026.10.26",
+  "timestamp": 1793161124004,
+  "device": "Android 17 arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "30216",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30232",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30280",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "30016",
+      "vcodec": "avc1.64001E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30011",
+      "vcodec": "hvc1.1.6.L120.90",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "100022",
+      "vcodec": "av01.0.08M.08.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "30032",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "30033",
+      "vcodec": "hvc1.1.6.L120.90",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "100023",
+      "vcodec": "av01.0.08M.08.0.110.01.01.01.0",
+      "acodec": "none",
+      "height": 480
+    }
+  ],
+  "title": "【游戏王ocg】2026.10.13~10.18环境速览，FTK杀不完啊杀不完",
+  "duration": 490.669,
+  "formats": [
+    {
+      "selector": "30216",
+      "container": "m4a",
+      "height": 0,
+      "fps": 0,
+      "codecs": "mp4a.40.2",
+      "bytes": 4030109,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": true,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30232",
+      "container": "m4a",
+      "height": 0,
+      "fps": 0,
+      "codecs": "mp4a.40.2",
+      "bytes": 6084479,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": true,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30280",
+      "container": "m4a",
+      "height": 0,
+      "fps": 0,
+      "codecs": "mp4a.40.2",
+      "bytes": 6084479,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": true,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "30232",
+      "container": "m4a",
+      "height": 0,
+      "fps": 0,
+      "codecs": "AAC 192 kbps",
+      "bytes": 11776056,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": true,
+      "convertAudio": true,
+      "expectAudio": true,
+      "note": "轉檔後大小可能不同；需下載原始音軌"
+    },
+    {
+      "selector": "30232",
+      "container": "mp3",
+      "height": 0,
+      "fps": 0,
+      "codecs": "MP3 192 kbps",
+      "bytes": 11776056,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": true,
+      "convertAudio": true,
+      "expectAudio": true,
+      "note": "轉檔後大小可能不同；需下載原始音軌"
+    }
+  ],
+  "selected": {
+    "selector": "30232",
+    "container": "mp3",
+    "height": 0,
+    "fps": 0,
+    "codecs": "MP3 192 kbps",
+    "bytes": 11776056,
+    "estimated": true,
+    "merge": false,
+    "audioOnly": true,
+    "convertAudio": true,
+    "expectAudio": true,
+    "note": "轉檔後大小可能不同；需下載原始音軌"
+  },
+  "status": "PASS",
+  "stage": "download",
+  "actualBytes": 11776523,
+  "processingObserved": true,
+  "probe": "\nAudio: mp3\nDuration: 490.656",
+  "hasAudio": true,
+  "hasVideo": false,
+  "completedStage": "publish"
+}

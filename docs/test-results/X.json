@@ -1,0 +1,128 @@
+{
+  "platform": "X",
+  "url": "https:\/\/x.com\/TopHeroes_\/status\/2001950365332455490",
+  "engine": "2026.10.26",
+  "timestamp": 1793076509238,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "hls-audio-32000-Audio",
+      "vcodec": "none",
+      "acodec": "",
+      "height": 0
+    },
+    {
+      "id": "hls-audio-64000-Audio",
+      "vcodec": "none",
+      "acodec": "",
+      "height": 0
+    },
+    {
+      "id": "hls-audio-128000-Audio",
+      "vcodec": "none",
+      "acodec": "",
+      "height": 0
+    },
+    {
+      "id": "http-432",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 320
+    },
+    {
+      "id": "hls-222",
+      "vcodec": "avc1.4D4015",
+      "acodec": "none",
+      "height": 320
+    },
+    {
+      "id": "http-832",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 540
+    },
+    {
+      "id": "hls-543",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "height": 540
+    },
+    {
+      "id": "http-1280",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 720
+    },
+    {
+      "id": "hls-893",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 720
+    }
+  ],
+  "title": "Top Heroes - Forgot to close My heroes solo level up in my phone  ✨Unlock the fog,...",
+  "duration": 30.278,
+  "formats": [
+    {
+      "selector": "http-1280",
+      "container": "mp4",
+      "height": 720,
+      "fps": 30,
+      "codecs": "h264 \/ aac",
+      "bytes": 3393585,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "http-832",
+      "container": "mp4",
+      "height": 540,
+      "fps": 30,
+      "codecs": "h264 \/ aac",
+      "bytes": 2069048,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "http-432",
+      "container": "mp4",
+      "height": 320,
+      "fps": 30,
+      "codecs": "h264 \/ aac",
+      "bytes": 853677,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    }
+  ],
+  "selected": {
+    "selector": "http-432",
+    "container": "mp4",
+    "height": 320,
+    "fps": 30,
+    "codecs": "h264 \/ aac",
+    "bytes": 853677,
+    "estimated": false,
+    "merge": false,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": ""
+  },
+  "actualBytes": 853677,
+  "hasAudio": true,
+  "hasVideo": true,
+  "status": "PASS",
+  "completedStage": "publish"
+}

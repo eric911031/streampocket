@@ -1,0 +1,178 @@
+{
+  "platform": "TikTok",
+  "url": "https:\/\/www.tiktok.com\/@patroxofficial\/video\/6742501081818877190",
+  "engine": "2026.10.26",
+  "timestamp": 1793076499069,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "audio",
+      "vcodec": "none",
+      "acodec": "aac",
+      "height": 0
+    },
+    {
+      "id": "download",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 0
+    },
+    {
+      "id": "h264_540p_293346-0",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    },
+    {
+      "id": "h264_540p_293346-1",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    },
+    {
+      "id": "h264_540p_422061-0",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    },
+    {
+      "id": "h264_540p_422061-1",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    },
+    {
+      "id": "h264_540p_800567-0",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    },
+    {
+      "id": "h264_540p_800567-1",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "height": 1024
+    }
+  ],
+  "title": "Tag 1 Friend reverse this Video and look what happens 🤩😱 @skyandtami ...",
+  "duration": 27,
+  "formats": [
+    {
+      "selector": "h264_540p_293346-0",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 1007170,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "h264_540p_293346-1",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 1007170,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "h264_540p_422061-0",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 1449097,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "h264_540p_422061-1",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 1449097,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "h264_540p_800567-0",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 2748647,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "h264_540p_800567-1",
+      "container": "mp4",
+      "height": 1024,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": 2748647,
+      "estimated": false,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "download",
+      "container": "mp4",
+      "height": 0,
+      "fps": 0,
+      "codecs": "h264 \/ aac",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "watermarked"
+    }
+  ],
+  "selected": {
+    "selector": "download",
+    "container": "mp4",
+    "height": 0,
+    "fps": 0,
+    "codecs": "h264 \/ aac",
+    "bytes": null,
+    "estimated": true,
+    "merge": false,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": "watermarked"
+  },
+  "actualBytes": 2027898,
+  "hasAudio": true,
+  "hasVideo": true,
+  "status": "PASS",
+  "completedStage": "publish"
+}

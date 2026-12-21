@@ -1,0 +1,21 @@
+{
+  "storyPage": {
+    "status": 200,
+    "route": {
+      "host": "www.instagram.com",
+      "path": "\/example_user\/",
+      "queryKeys": [
+        "show_story_unavailable"
+      ]
+    },
+    "bytes": 720803,
+    "userJson": true,
+    "targetIdInHtml": false,
+    "loginForm": false
+  },
+  "profile": {
+    "errorType": "HTTPError",
+    "status": 429,
+    "hasRequestedProfile": false
+  }
+}

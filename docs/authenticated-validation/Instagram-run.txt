@@ -1,0 +1,21 @@
+
+tw.eric.streampocket.PlatformTest:
+Error in instagramReportedStory(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Instagram-ReportedStory parse: AUTH_REQUIRED — 來源要求登入、驗證或觀看權限。Facebook／Instagram 請到設定開啟平台登入並完成驗證；原有登入資料不會因這次失敗被清除。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:6)
+	at tw.eric.streampocket.PlatformTest.instagramReportedStory(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:9)
+
+
+Time: 3.35
+There was 1 failure:
+1) instagramReportedStory(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Instagram-ReportedStory parse: AUTH_REQUIRED — 來源要求登入、驗證或觀看權限。Facebook／Instagram 請到設定開啟平台登入並完成驗證；原有登入資料不會因這次失敗被清除。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:6)
+	at tw.eric.streampocket.PlatformTest.instagramReportedStory(r8-map-id-fd6eb7884f11b7479a55998392ccc9eecf1b3f77f2beb330892b2fcc416eefc9:9)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

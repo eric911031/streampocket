@@ -1,0 +1,9 @@
+
+tw.eric.streampocket.SessionStorageTest:....
+tw.eric.streampocket.LoginScreenTest:.
+
+Time: 9.599
+
+OK (5 tests)
+
+

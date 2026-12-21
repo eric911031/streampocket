@@ -1,0 +1,24 @@
+
+tw.eric.streampocket.LoginRenderingTest:..
+Error in failedNavigationShowsAnErrorAndRendererCanBeRestarted(tw.eric.streampocket.LoginRenderingTest):
+java.lang.AssertionError: Failed navigation silently left a blank page
+	at org.junit.Assert.fail(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:11)
+	at org.junit.Assert.assertTrue(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:3)
+	at tw.eric.streampocket.LoginRenderingTest.failedNavigationShowsAnErrorAndRendererCanBeRestarted(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:101)
+
+tw.eric.streampocket.LoginScreenTest:.
+tw.eric.streampocket.SessionStorageTest:.....
+tw.eric.streampocket.BrowserSessionPersistenceTest:.
+
+Time: 54.087
+There was 1 failure:
+1) failedNavigationShowsAnErrorAndRendererCanBeRestarted(tw.eric.streampocket.LoginRenderingTest)
+java.lang.AssertionError: Failed navigation silently left a blank page
+	at org.junit.Assert.fail(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:11)
+	at org.junit.Assert.assertTrue(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:3)
+	at tw.eric.streampocket.LoginRenderingTest.failedNavigationShowsAnErrorAndRendererCanBeRestarted(r8-map-id-18d127c9ff2b715adb154908c3a9dfe5d6ed2deb582e29689ede6cf2e5365fe4:101)
+
+FAILURES!!!
+Tests run: 10,  Failures: 1
+
+

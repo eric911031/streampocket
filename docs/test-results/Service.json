@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "wifiWaiting": true,
+  "concurrency": 1,
+  "duplicateRejected": true,
+  "pauseResume": true,
+  "completed": 2
+}

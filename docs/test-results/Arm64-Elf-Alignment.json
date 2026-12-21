@@ -1,0 +1,51 @@
+[
+  {
+    "file": "lib/arm64-v8a/libandroidx.graphics.path.so",
+    "load_alignments": [
+      16384,
+      16384,
+      16384
+    ],
+    "at_least_16k": true
+  },
+  {
+    "file": "lib/arm64-v8a/libffmpeg.so",
+    "load_alignments": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "at_least_16k": true
+  },
+  {
+    "file": "lib/arm64-v8a/libffprobe.so",
+    "load_alignments": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "at_least_16k": true
+  },
+  {
+    "file": "lib/arm64-v8a/libpython.so",
+    "load_alignments": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "at_least_16k": true
+  },
+  {
+    "file": "lib/arm64-v8a/libqjs.so",
+    "load_alignments": [
+      16384,
+      16384,
+      16384,
+      16384
+    ],
+    "at_least_16k": true
+  }
+]

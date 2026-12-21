@@ -1,0 +1,844 @@
+{
+  "platform": "YouTube",
+  "url": "https:\/\/www.youtube.com\/watch?v=aqz-KE-bpKQ",
+  "engine": "2026.10.26",
+  "timestamp": 1793078738233,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "233",
+      "vcodec": "none",
+      "acodec": "",
+      "height": 0
+    },
+    {
+      "id": "234",
+      "vcodec": "none",
+      "acodec": "",
+      "height": 0
+    },
+    {
+      "id": "139-drc",
+      "vcodec": "none",
+      "acodec": "mp4a.40.5",
+      "height": 0
+    },
+    {
+      "id": "249-drc",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "250-drc",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "139",
+      "vcodec": "none",
+      "acodec": "mp4a.40.5",
+      "height": 0
+    },
+    {
+      "id": "249",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "250",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "140-drc",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "251-drc",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "140",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "height": 0
+    },
+    {
+      "id": "251",
+      "vcodec": "none",
+      "acodec": "opus",
+      "height": 0
+    },
+    {
+      "id": "602",
+      "vcodec": "vp09.00.10.08",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "269",
+      "vcodec": "avc1.4D400C",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "160",
+      "vcodec": "avc1.4D400C",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "603",
+      "vcodec": "vp09.00.11.08",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "278",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "394",
+      "vcodec": "av01.0.00M.08",
+      "acodec": "none",
+      "height": 144
+    },
+    {
+      "id": "229",
+      "vcodec": "avc1.4D4015",
+      "acodec": "none",
+      "height": 240
+    },
+    {
+      "id": "133",
+      "vcodec": "avc1.4D4015",
+      "acodec": "none",
+      "height": 240
+    },
+    {
+      "id": "604",
+      "vcodec": "vp09.00.20.08",
+      "acodec": "none",
+      "height": 240
+    },
+    {
+      "id": "242",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 240
+    },
+    {
+      "id": "395",
+      "vcodec": "av01.0.00M.08",
+      "acodec": "none",
+      "height": 240
+    },
+    {
+      "id": "230",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "134",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "605",
+      "vcodec": "vp09.00.21.08",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "243",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "396",
+      "vcodec": "av01.0.01M.08",
+      "acodec": "none",
+      "height": 360
+    },
+    {
+      "id": "231",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "135",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "606",
+      "vcodec": "vp09.00.30.08",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "244",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "397",
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "height": 480
+    },
+    {
+      "id": "311",
+      "vcodec": "avc1.4D4020",
+      "acodec": "none",
+      "height": 720
+    },
+    {
+      "id": "298",
+      "vcodec": "avc1.4D4020",
+      "acodec": "none",
+      "height": 720
+    },
+    {
+      "id": "612",
+      "vcodec": "vp09.00.40.08",
+      "acodec": "none",
+      "height": 720
+    },
+    {
+      "id": "302",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 720
+    },
+    {
+      "id": "398",
+      "vcodec": "av01.0.08M.08",
+      "acodec": "none",
+      "height": 720
+    },
+    {
+      "id": "312",
+      "vcodec": "avc1.64002A",
+      "acodec": "none",
+      "height": 1080
+    },
+    {
+      "id": "299",
+      "vcodec": "avc1.64002A",
+      "acodec": "none",
+      "height": 1080
+    },
+    {
+      "id": "617",
+      "vcodec": "vp09.00.41.08",
+      "acodec": "none",
+      "height": 1080
+    },
+    {
+      "id": "303",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 1080
+    },
+    {
+      "id": "399",
+      "vcodec": "av01.0.09M.08",
+      "acodec": "none",
+      "height": 1080
+    },
+    {
+      "id": "623",
+      "vcodec": "vp09.00.50.08",
+      "acodec": "none",
+      "height": 1440
+    },
+    {
+      "id": "308",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 1440
+    },
+    {
+      "id": "400",
+      "vcodec": "av01.0.12M.08",
+      "acodec": "none",
+      "height": 1440
+    },
+    {
+      "id": "628",
+      "vcodec": "vp09.00.51.08",
+      "acodec": "none",
+      "height": 2160
+    },
+    {
+      "id": "315",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "height": 2160
+    },
+    {
+      "id": "401",
+      "vcodec": "av01.0.13M.08",
+      "acodec": "none",
+      "height": 2160
+    }
+  ],
+  "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+  "duration": 635,
+  "formats": [
+    {
+      "selector": "401+140-drc",
+      "container": "mp4",
+      "height": 2160,
+      "fps": 60,
+      "codecs": "av01.0.13M.08 \/ mp4a.40.2",
+      "bytes": 722716776,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "2160p60"
+    },
+    {
+      "selector": "628+140-drc",
+      "container": "mp4",
+      "height": 2160,
+      "fps": 60,
+      "codecs": "vp09.00.51.08 \/ mp4a.40.2",
+      "bytes": 2231748272,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "315+251-drc",
+      "container": "webm",
+      "height": 2160,
+      "fps": 60,
+      "codecs": "vp9 \/ opus",
+      "bytes": 1372528406,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "2160p60"
+    },
+    {
+      "selector": "400+140-drc",
+      "container": "mp4",
+      "height": 1440,
+      "fps": 60,
+      "codecs": "av01.0.12M.08 \/ mp4a.40.2",
+      "bytes": 322825809,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "1440p60"
+    },
+    {
+      "selector": "623+140-drc",
+      "container": "mp4",
+      "height": 1440,
+      "fps": 60,
+      "codecs": "vp09.00.50.08 \/ mp4a.40.2",
+      "bytes": 1125517947,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "308+251-drc",
+      "container": "webm",
+      "height": 1440,
+      "fps": 60,
+      "codecs": "vp9 \/ opus",
+      "bytes": 483622629,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "1440p60"
+    },
+    {
+      "selector": "299+140-drc",
+      "container": "mp4",
+      "height": 1080,
+      "fps": 60,
+      "codecs": "avc1.64002A \/ mp4a.40.2",
+      "bytes": 267891149,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "1080p60"
+    },
+    {
+      "selector": "399+140-drc",
+      "container": "mp4",
+      "height": 1080,
+      "fps": 60,
+      "codecs": "av01.0.09M.08 \/ mp4a.40.2",
+      "bytes": 134658372,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "1080p60"
+    },
+    {
+      "selector": "312+140-drc",
+      "container": "mp4",
+      "height": 1080,
+      "fps": 60,
+      "codecs": "avc1.64002A \/ mp4a.40.2",
+      "bytes": 599055084,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "617+140-drc",
+      "container": "mp4",
+      "height": 1080,
+      "fps": 60,
+      "codecs": "vp09.00.41.08 \/ mp4a.40.2",
+      "bytes": 408928147,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "303+251-drc",
+      "container": "webm",
+      "height": 1080,
+      "fps": 60,
+      "codecs": "vp9 \/ opus",
+      "bytes": 178995114,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "1080p60"
+    },
+    {
+      "selector": "298+140-drc",
+      "container": "mp4",
+      "height": 720,
+      "fps": 60,
+      "codecs": "avc1.4D4020 \/ mp4a.40.2",
+      "bytes": 160796363,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "720p60"
+    },
+    {
+      "selector": "398+140-drc",
+      "container": "mp4",
+      "height": 720,
+      "fps": 60,
+      "codecs": "av01.0.08M.08 \/ mp4a.40.2",
+      "bytes": 81555323,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "720p60"
+    },
+    {
+      "selector": "311+140-drc",
+      "container": "mp4",
+      "height": 720,
+      "fps": 60,
+      "codecs": "avc1.4D4020 \/ mp4a.40.2",
+      "bytes": 371733022,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "612+140-drc",
+      "container": "mp4",
+      "height": 720,
+      "fps": 60,
+      "codecs": "vp09.00.40.08 \/ mp4a.40.2",
+      "bytes": 251780014,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "302+251-drc",
+      "container": "webm",
+      "height": 720,
+      "fps": 60,
+      "codecs": "vp9 \/ opus",
+      "bytes": 122935247,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "720p60"
+    },
+    {
+      "selector": "135+140-drc",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "avc1.4D401F \/ mp4a.40.2",
+      "bytes": 38478640,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "480p"
+    },
+    {
+      "selector": "397+140-drc",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "av01.0.04M.08 \/ mp4a.40.2",
+      "bytes": 36270070,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "480p"
+    },
+    {
+      "selector": "231+140-drc",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "avc1.4D401F \/ mp4a.40.2",
+      "bytes": 112747637,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "606+140-drc",
+      "container": "mp4",
+      "height": 480,
+      "fps": 30,
+      "codecs": "vp09.00.30.08 \/ mp4a.40.2",
+      "bytes": 100598182,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "244+251-drc",
+      "container": "webm",
+      "height": 480,
+      "fps": 30,
+      "codecs": "vp9 \/ opus",
+      "bytes": 43396987,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "480p"
+    },
+    {
+      "selector": "134+140-drc",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "avc1.4D401E \/ mp4a.40.2",
+      "bytes": 28565606,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "360p"
+    },
+    {
+      "selector": "396+140-drc",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "av01.0.01M.08 \/ mp4a.40.2",
+      "bytes": 25570304,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "360p"
+    },
+    {
+      "selector": "230+140-drc",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "avc1.4D401E \/ mp4a.40.2",
+      "bytes": 74839089,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "605+140-drc",
+      "container": "mp4",
+      "height": 360,
+      "fps": 30,
+      "codecs": "vp09.00.21.08 \/ mp4a.40.2",
+      "bytes": 68987405,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "243+251-drc",
+      "container": "webm",
+      "height": 360,
+      "fps": 30,
+      "codecs": "vp9 \/ opus",
+      "bytes": 34368461,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "360p"
+    },
+    {
+      "selector": "133+140-drc",
+      "container": "mp4",
+      "height": 240,
+      "fps": 30,
+      "codecs": "avc1.4D4015 \/ mp4a.40.2",
+      "bytes": 19594979,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "240p"
+    },
+    {
+      "selector": "395+140-drc",
+      "container": "mp4",
+      "height": 240,
+      "fps": 30,
+      "codecs": "av01.0.00M.08 \/ mp4a.40.2",
+      "bytes": 17848283,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "240p"
+    },
+    {
+      "selector": "229+140-drc",
+      "container": "mp4",
+      "height": 240,
+      "fps": 30,
+      "codecs": "avc1.4D4015 \/ mp4a.40.2",
+      "bytes": 34941325,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "604+140-drc",
+      "container": "mp4",
+      "height": 240,
+      "fps": 30,
+      "codecs": "vp09.00.20.08 \/ mp4a.40.2",
+      "bytes": 33788482,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "242+251-drc",
+      "container": "webm",
+      "height": 240,
+      "fps": 30,
+      "codecs": "vp9 \/ opus",
+      "bytes": 20457206,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "240p"
+    },
+    {
+      "selector": "160+140-drc",
+      "container": "mp4",
+      "height": 144,
+      "fps": 30,
+      "codecs": "avc1.4D400C \/ mp4a.40.2",
+      "bytes": 14595389,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "144p"
+    },
+    {
+      "selector": "394+140-drc",
+      "container": "mp4",
+      "height": 144,
+      "fps": 30,
+      "codecs": "av01.0.00M.08 \/ mp4a.40.2",
+      "bytes": 14911229,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "144p"
+    },
+    {
+      "selector": "269+140-drc",
+      "container": "mp4",
+      "height": 144,
+      "fps": 30,
+      "codecs": "avc1.4D400C \/ mp4a.40.2",
+      "bytes": 23740163,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "603+140-drc",
+      "container": "mp4",
+      "height": 144,
+      "fps": 30,
+      "codecs": "vp09.00.11.08 \/ mp4a.40.2",
+      "bytes": 23223114,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    },
+    {
+      "selector": "278+251-drc",
+      "container": "webm",
+      "height": 144,
+      "fps": 30,
+      "codecs": "vp9 \/ opus",
+      "bytes": 15548737,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": "144p"
+    },
+    {
+      "selector": "602+140-drc",
+      "container": "mp4",
+      "height": 144,
+      "fps": 15,
+      "codecs": "vp09.00.10.08 \/ mp4a.40.2",
+      "bytes": 17672103,
+      "estimated": true,
+      "merge": true,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": true,
+      "note": ""
+    }
+  ],
+  "selected": {
+    "selector": "160+140-drc",
+    "container": "mp4",
+    "height": 144,
+    "fps": 30,
+    "codecs": "avc1.4D400C \/ mp4a.40.2",
+    "bytes": 14595389,
+    "estimated": true,
+    "merge": true,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": true,
+    "note": "144p"
+  },
+  "actualBytes": 14877816,
+  "hasAudio": true,
+  "hasVideo": true,
+  "status": "PASS",
+  "completedStage": "publish"
+}

@@ -1,0 +1,21 @@
+
+tw.eric.streampocket.PlatformTest:
+Error in facebookReportedShare(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Facebook-ReportedShare parse: UNSUPPORTED — 目前引擎不支援這個網址。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:9)
+
+
+Time: 5.858
+There was 1 failure:
+1) facebookReportedShare(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Facebook-ReportedShare parse: UNSUPPORTED — 目前引擎不支援這個網址。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:127)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-91a1d2bf6376bd714c4710325dec1af7bdb9c05f679cb10f5aaed340bceb6ea2:9)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

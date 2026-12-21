@@ -1,0 +1,24 @@
+# Build output and local state
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+__pycache__/
+*.pyc
+*.log
+
+# Packages and signing material
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+signing.properties
+
+# Login data
+*cookies*.txt
+.env

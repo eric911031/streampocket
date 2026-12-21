@@ -1,0 +1,22 @@
+
+tw.eric.streampocket.FacebookNetworkTest:.
+tw.eric.streampocket.PlatformTest:
+Error in facebookReportedShare(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Facebook-ReportedShare parse: FACEBOOK_UNAVAILABLE — Facebook 未提供可解析的影音資料，可能需要登入／社團權限，或網站格式已變更。此版本尚無法下載這個連結；請在 Facebook 確認存取權限。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:122)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:9)
+
+
+Time: 10.139
+There was 1 failure:
+1) facebookReportedShare(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Facebook-ReportedShare parse: FACEBOOK_UNAVAILABLE — Facebook 未提供可解析的影音資料，可能需要登入／社團權限，或網站格式已變更。此版本尚無法下載這個連結；請在 Facebook 確認存取權限。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:122)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-503f8f2f2b6507e07cab91660d054890f0c4010d946861a61ccecf047522cad1:9)
+
+FAILURES!!!
+Tests run: 2,  Failures: 1
+
+

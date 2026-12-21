@@ -1,0 +1,12 @@
+{
+  "platform": "Bilibili-ReportedShare",
+  "url": "https:\/\/b23.tv\/Wn2zqjO",
+  "engine": "2026.10.26",
+  "timestamp": 1793080145495,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "ACCESS_RESTRICTED",
+  "reason": "網站拒絕存取，可能有地區、登入或來源限制。",
+  "httpStatus": 412
+}

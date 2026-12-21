@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "initial": "https:\/\/b23.tv\/Wn2zqjO",
+      "hops": [
+        {
+          "host": "b23.tv",
+          "path": "\/Wn2zqjO",
+          "status": 302
+        },
+        {
+          "host": "www.bilibili.com",
+          "path": "\/video\/BV1Syno6wE9U",
+          "status": 302
+        },
+        {
+          "host": "m.bilibili.com",
+          "path": "\/video\/BV1Syno6wE9U",
+          "status": 302
+        },
+        {
+          "host": "m.bilibili.com",
+          "path": "\/video\/BV1Syno6wE9U",
+          "status": 200,
+          "initialState": true,
+          "nextData": false,
+          "securityPage": false
+        }
+      ]
+    },
+    {
+      "initial": "https:\/\/www.bilibili.com\/video\/BV13x41117TL",
+      "hops": [
+        {
+          "host": "www.bilibili.com",
+          "path": "\/video\/BV13x41117TL",
+          "status": 302
+        },
+        {
+          "host": "m.bilibili.com",
+          "path": "\/video\/BV13x41117TL",
+          "status": 302
+        },
+        {
+          "host": "m.bilibili.com",
+          "path": "\/video\/BV13x41117TL",
+          "status": 200,
+          "initialState": true,
+          "nextData": false,
+          "securityPage": false
+        }
+      ]
+    },
+    {
+      "initial": "https:\/\/api.bilibili.com\/x\/web-interface\/view?bvid=BV13x41117TL",
+      "hops": [
+        {
+          "host": "api.bilibili.com",
+          "path": "\/x\/web-interface\/view",
+          "status": 200,
+          "initialState": false,
+          "nextData": false,
+          "securityPage": false,
+          "apiCode": 0,
+          "hasData": true
+        }
+      ]
+    }
+  ]
+}

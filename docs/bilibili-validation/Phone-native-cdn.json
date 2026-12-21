@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "agent": "engine default",
+      "error": "HTTPError",
+      "httpStatus": 412
+    },
+    {
+      "agent": "StreamPocket\/0.1.2 (Android)",
+      "status": 200,
+      "apiCode": 0,
+      "stage": "playback",
+      "playStatus": 200,
+      "playCode": 0,
+      "videoCount": 6,
+      "mediaRequests": [
+        {
+          "kind": "video",
+          "scheme": "https",
+          "host": "upos-sz-mirrorcosov.bilivideo.com",
+          "error": "HTTPError",
+          "status": 403
+        },
+        {
+          "kind": "video",
+          "scheme": "https",
+          "host": "upos-hz-mirrorakam.akamaized.net",
+          "status": 206,
+          "received": 1024
+        },
+        {
+          "kind": "audio",
+          "scheme": "https",
+          "host": "upos-sz-mirrorcosov.bilivideo.com",
+          "error": "HTTPError",
+          "status": 403
+        },
+        {
+          "kind": "audio",
+          "scheme": "https",
+          "host": "upos-hz-mirrorakam.akamaized.net",
+          "status": 206,
+          "received": 1024
+        }
+      ]
+    }
+  ]
+}

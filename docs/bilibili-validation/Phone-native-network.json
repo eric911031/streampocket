@@ -1,0 +1,18 @@
+{
+  "results": [
+    {
+      "agent": "engine default",
+      "error": "HTTPError",
+      "httpStatus": 412
+    },
+    {
+      "agent": "StreamPocket\/0.1.2 (Android)",
+      "status": 200,
+      "apiCode": 0,
+      "stage": "playback",
+      "playStatus": 200,
+      "playCode": 0,
+      "videoCount": 6
+    }
+  ]
+}

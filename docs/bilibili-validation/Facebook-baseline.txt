@@ -1,0 +1,21 @@
+
+tw.eric.streampocket.PlatformTest:
+Error in facebookReportedShare(tw.eric.streampocket.PlatformTest):
+java.lang.AssertionError: Facebook-ReportedShare parse: ENGINE_ERROR — 引擎無法完成此操作。可能是網站變更或媒體格式問題；請查看診斷代碼並重新解析。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:122)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:9)
+
+
+Time: 5.674
+There was 1 failure:
+1) facebookReportedShare(tw.eric.streampocket.PlatformTest)
+java.lang.AssertionError: Facebook-ReportedShare parse: ENGINE_ERROR — 引擎無法完成此操作。可能是網站變更或媒體格式問題；請查看診斷代碼並重新解析。
+	at tw.eric.streampocket.PlatformTest.verify(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:122)
+	at tw.eric.streampocket.PlatformTest.verify$default(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:6)
+	at tw.eric.streampocket.PlatformTest.facebookReportedShare(r8-map-id-649d2a271862a5e68964806be4fe8d8a10e349f3747f90d8bc5dcf74829ab351:9)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

@@ -1,0 +1,11 @@
+{
+  "platform": "Threads",
+  "url": "https:\/\/www.threads.com\/@nasa\/post\/DaDiBxclMT9",
+  "engine": "2026.10.26",
+  "timestamp": 1793075002519,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "status": "FAIL",
+  "failedStage": "parse",
+  "errorCode": "ENGINE_ERROR",
+  "reason": "引擎無法完成此操作。可能是網站變更或媒體格式問題；請查看診斷代碼並重新解析。"
+}

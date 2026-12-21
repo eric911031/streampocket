@@ -1,0 +1,95 @@
+{
+  "baseline": {
+    "file": "StreamPocket-0.1.0-universal.apk",
+    "bytes": 221557454,
+    "sha256": "77b683f9619aa70fa486f577bdae5ebe44f23ee5ea2328874e5aa401af8fd864",
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "compressedEntryBytes": {
+      "META-INF": 18601,
+      "dex": 67139888,
+      "lib/arm64-v8a": 50213249,
+      "lib/armeabi-v7a": 43542050,
+      "lib/x86_64": 53216822,
+      "assets": 2942425,
+      "res": 3308388,
+      "resources.arsc": 683028,
+      "DebugProbesKt.bin": 780,
+      "kotlin": 12342,
+      "okhttp3": 41543,
+      "AndroidManifest.xml": 2126
+    }
+  },
+  "optimized": [
+    {
+      "file": "app-arm64-v8a-release.apk",
+      "bytes": 60700273,
+      "sha256": "d0a77f90206379f8da92626b51fedad34b6a6087846891f6ef9829c474d3ac77",
+      "abis": [
+        "arm64-v8a"
+      ],
+      "compressedEntryBytes": {
+        "META-INF": 25171,
+        "assets": 10041,
+        "dex": 7086052,
+        "lib/arm64-v8a": 50151628,
+        "DebugProbesKt.bin": 780,
+        "kotlin": 12342,
+        "okhttp3": 41558,
+        "AndroidManifest.xml": 2056,
+        "res": 3162706,
+        "resources.arsc": 153952
+      },
+      "savedBytes": 160857181,
+      "reductionPercent": 72.6
+    },
+    {
+      "file": "app-armeabi-v7a-release.apk",
+      "bytes": 54047139,
+      "sha256": "320470d4cae8984e14831a39402fe3dd65d5ba6b3e6a0878d3941df6bef71a51",
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "compressedEntryBytes": {
+        "META-INF": 25171,
+        "assets": 10041,
+        "dex": 7086052,
+        "lib/armeabi-v7a": 43498467,
+        "DebugProbesKt.bin": 780,
+        "kotlin": 12342,
+        "okhttp3": 41558,
+        "AndroidManifest.xml": 2056,
+        "res": 3162706,
+        "resources.arsc": 153952
+      },
+      "savedBytes": 167510315,
+      "reductionPercent": 75.61
+    },
+    {
+      "file": "app-x86_64-release.apk",
+      "bytes": 63692272,
+      "sha256": "2719527aa199ccee1ae90d2d0177b460c8c7393f1a17a573ed70151fb3fa7cd3",
+      "abis": [
+        "x86_64"
+      ],
+      "compressedEntryBytes": {
+        "META-INF": 25171,
+        "assets": 10041,
+        "dex": 7086052,
+        "lib/x86_64": 53143669,
+        "DebugProbesKt.bin": 780,
+        "kotlin": 12342,
+        "okhttp3": 41558,
+        "AndroidManifest.xml": 2056,
+        "res": 3162706,
+        "resources.arsc": 153952
+      },
+      "savedBytes": 157865182,
+      "reductionPercent": 71.25
+    }
+  ],
+  "note": "APK bytes only; not total installed/data usage."
+}

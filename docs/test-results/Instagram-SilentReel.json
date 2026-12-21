@@ -1,0 +1,169 @@
+{
+  "platform": "Instagram-SilentReel",
+  "url": "https:\/\/www.instagram.com\/reel\/Chunk8-jurw\/",
+  "engine": "2026.10.26",
+  "timestamp": 1793076602928,
+  "device": "Android 16 x86_64, arm64-v8a",
+  "metadataFormats": [
+    {
+      "id": "0",
+      "vcodec": "",
+      "acodec": "none",
+      "height": 0
+    },
+    {
+      "id": "1",
+      "vcodec": "",
+      "acodec": "none",
+      "height": 0
+    },
+    {
+      "id": "2",
+      "vcodec": "",
+      "acodec": "none",
+      "height": 0
+    },
+    {
+      "id": "dash-747962539633307v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 840
+    },
+    {
+      "id": "dash-2162089093995799v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 1280
+    },
+    {
+      "id": "dash-389862563296509v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 1280
+    },
+    {
+      "id": "dash-381042170865427v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 1280
+    },
+    {
+      "id": "dash-5586132858113159v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 1280
+    },
+    {
+      "id": "dash-841320813455671v",
+      "vcodec": "avc1.64001F",
+      "acodec": "none",
+      "height": 1280
+    }
+  ],
+  "title": "Video by instagram",
+  "formats": [
+    {
+      "selector": "dash-2162089093995799v",
+      "container": "mp4",
+      "height": 1280,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    },
+    {
+      "selector": "dash-389862563296509v",
+      "container": "mp4",
+      "height": 1280,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    },
+    {
+      "selector": "dash-381042170865427v",
+      "container": "mp4",
+      "height": 1280,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    },
+    {
+      "selector": "dash-5586132858113159v",
+      "container": "mp4",
+      "height": 1280,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    },
+    {
+      "selector": "dash-841320813455671v",
+      "container": "mp4",
+      "height": 1280,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    },
+    {
+      "selector": "dash-747962539633307v",
+      "container": "mp4",
+      "height": 840,
+      "fps": 30,
+      "codecs": "avc1.64001F \/ none",
+      "bytes": null,
+      "estimated": true,
+      "merge": false,
+      "audioOnly": false,
+      "convertAudio": false,
+      "expectAudio": false,
+      "note": "DASH video · 來源無音軌"
+    }
+  ],
+  "selected": {
+    "selector": "dash-747962539633307v",
+    "container": "mp4",
+    "height": 840,
+    "fps": 30,
+    "codecs": "avc1.64001F \/ none",
+    "bytes": null,
+    "estimated": true,
+    "merge": false,
+    "audioOnly": false,
+    "convertAudio": false,
+    "expectAudio": false,
+    "note": "DASH video · 來源無音軌"
+  },
+  "actualBytes": 63867,
+  "hasAudio": false,
+  "hasVideo": true,
+  "status": "PASS",
+  "completedStage": "publish"
+}

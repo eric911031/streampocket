@@ -1,0 +1,33 @@
+{
+  "share": {
+    "status": 200,
+    "route": {
+      "host": "www.facebook.com",
+      "path": "\/share\/v\/EXAMPLE\/",
+      "queryKeys": []
+    },
+    "bytes": 48046,
+    "videoData": false,
+    "loginForm": false,
+    "checkpoint": false,
+    "title": "Facebook",
+    "markers": [
+      "javascript"
+    ]
+  },
+  "canonical": {
+    "status": 200,
+    "route": {
+      "host": "www.facebook.com",
+      "path": "\/groups\/{id}\/permalink\/{id}\/",
+      "queryKeys": []
+    },
+    "bytes": 48045,
+    "videoData": false,
+    "loginForm": false,
+    "title": "Facebook",
+    "markers": [
+      "javascript"
+    ]
+  }
+}
